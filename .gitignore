@@ -18,6 +18,9 @@ data/
 # 双击打开时的明文缓存目录
 .vault_open/
 
+# 运行时生成的便携设置
+settings.json
+
 # 编辑器 / 系统
 .idea/
 .vscode/
